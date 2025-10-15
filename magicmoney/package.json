@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@erc7824/nitrolite": "^0.4.0"
+  }
+}
